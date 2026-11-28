@@ -2,9 +2,10 @@
 <img width="1584" height="396" alt="Beatriz Graciolli Nascimento" src="https://github.com/user-attachments/assets/83b50923-811f-41b4-929e-105c8afedaa4" />
 </div>
 
-<p>Olá! Seja bem-vindo(a) ao meu perfil! 😸</p>
+<div align=center>
+<p>Olá! Seja bem-vindo(a) ao meu perfil!</p>
 <p>Meu nome é Beatriz e estou cursando o terceiro ano do ensino médio técnico em informática!</p>
-
+</div>
 <div align=center>
 <img width="500" height="68" alt="Image" src="https://github.com/user-attachments/assets/f8f3f25c-a17d-4741-9f32-f5095a601a15" />
 </div>
