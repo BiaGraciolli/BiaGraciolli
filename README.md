@@ -1,5 +1,5 @@
 <div align=center>
-<img width="222" height="125" alt="Image" src="https://github.com/user-attachments/assets/5de2853e-0cea-4371-96cc-05476707a080" />
+<img width="1584" height="396" alt="Beatriz Graciolli Nascimento" src="https://github.com/user-attachments/assets/83b50923-811f-41b4-929e-105c8afedaa4" />
 </div>
 
 <p>Olá! Seja bem-vindo(a) ao meu perfil! 😸</p>
